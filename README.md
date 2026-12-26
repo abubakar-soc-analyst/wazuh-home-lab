@@ -17,6 +17,8 @@ A home SOC lab built on my own PC with Wazuh and a Windows endpoint, to practice
 - [ ] First Atomic Red Team test
 - [ ] Incident write-up (alert, rule ID, MITRE technique, L1 action)
 
-## Screenshot
+## Wazuh server installed and dashboard working
 ![Wazuh dashboard](images/Dashboard.PNG)
 
+## Windows VM
+![Windows Vm](images/agent-enrolled.PNG)
